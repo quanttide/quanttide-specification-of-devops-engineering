@@ -6,8 +6,8 @@ project:
   authors:
     - name: 量潮科技
       email: opensource@quanttide.com
-  github: https://github.com/quanttide/quanttide-specification-of-devops
-  source: https://github.com/quanttide/quanttide-specification-of-devops/tree/main
+  github: https://github.com/quanttide/quanttide-specification-of-devops-engineering
+  source: https://github.com/quanttide/quanttide-specification-of-devops-engineering/tree/main
   toc:
     - file: README.md
     - title: 契约文件规范
